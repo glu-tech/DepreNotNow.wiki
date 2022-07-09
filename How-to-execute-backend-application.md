@@ -5,21 +5,6 @@
 ## Pré-requisitos
 Além dos requisitos que se encontra [nessa documentação](https://github.com/glu-tech/DepreNotNow/wiki/Prerequisites), necessário instalar o conteúdo no arquivo: [requirements.txt](https://github.com/glu-tech/DepreNotNow/blob/main/Backend/Services/Core.API/API/src/requirements.txt).
 
-## Obtendo as fontes
-Primeiro, faça um fork do repositório do DepreNotNow para que você possa fazer uma pull request. Em seguida, clone seu fork localmente:
-
-`git clone https://github.com/<<<your-github-account>>>/DepreNotNow.git`
-
-Ocasionalmente, você desejará mesclar alterações no repositório upstream (o repositório de código oficial) com seu fork.
-
-```
-cd DepreNotNow
-git checkout main
-git pull https://github.com/glu-tech/DepreNotNow.git main
-```
-
-Gerencie quaisquer conflitos de mesclagem, confirme-os e, em seguida, envie-os para sua bifurcação.
-
 ## Construir e executar
 
 Levando em consideração que todas as dependências estejam devidamente instaladas de acordo com os pré-requisitos citados nesta documentação.
