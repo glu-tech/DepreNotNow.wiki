@@ -1,7 +1,7 @@
 # Pré-requisitos para executar o projeto
 
 ***
-_Observação: Para baixar as ferramentas necessárias, clonar o repositório e instalar dependências via yarn, você precisa de acesso à rede._
+> **Observação**: _Para baixar as ferramentas necessárias, clonar o repositório e instalar dependências via yarn, você precisa de acesso à rede._
 
 **Você precisará das seguintes ferramentas:**
 * [Git](https://git-scm.com/)
