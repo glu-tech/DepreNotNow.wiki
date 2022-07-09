@@ -9,7 +9,7 @@ Após clonar e construir o repositório, confira a [lista de pré-requisitos](ht
 
 ## Testes
 Antes de qualquer pull request, necessário que execute e/ou aprimore os testes com base no que foi modificado, para que tenha uma assertividade maior e garantia de que todos os testes continuem funcionando corretamenta.
-Para realizar a execução dos testes, [acesse aqui](https://github.com/glu-tech/DepreNotNow/wiki/How-to-execute-Tests).
+[Veja como realizar a execução dos testes aqui](https://github.com/glu-tech/DepreNotNow/wiki/How-to-execute-Tests).
 
 ## Etiqueta de discussão
 
