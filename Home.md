@@ -1,4 +1,4 @@
-# Bem-vindo ao Wiki do DepreNotNow. 
+# Bem-vindo ao Wiki do DepreNotNow
 
 ***
 
