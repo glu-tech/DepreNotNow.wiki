@@ -4,7 +4,7 @@
 
 ## Pré-requisitos
 
-Além dos requisitos que se encontra [nessa documentação](https://github.com/glu-tech/DepreNotNow/wiki/Prerequisites), necessário instalar o conteúdo no arquivo: [requirements.txt](https://github.com/glu-tech/DepreNotNow/blob/main/Backend/Services/Core.API/API/src/requirements.txt). Após a instalação das bibliotecas para executar os testes, é necessário instalar a biblioteca de teste: [pytest](https://docs.pytest.org/en/7.1.x/).
+Além dos requisitos que se encontra [nessa documentação](https://github.com/glu-tech/DepreNotNow/wiki/Prerequisites), necessário instalar o conteúdo no arquivo: [requirements.txt](https://github.com/glu-tech/DepreNotNow/blob/main/Backend/Services/Core.API/API/src/requirements.txt). Após a instalação das bibliotecas contidas no projeto, é necessário instalar a biblioteca de teste: [pytest](https://docs.pytest.org/en/7.1.x/).
 
 ## Executando os testes
 
