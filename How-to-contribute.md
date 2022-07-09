@@ -14,9 +14,3 @@ Antes de qualquer pull request, necessário que execute e/ou aprimore os testes 
 ## Etiqueta de discussão
 
 Para manter a conversa clara e transparente, limite a discussão ao inglês. Seja atencioso e respeituoso com os outros e tente ser cortês e profissional em todos os momentos.
-
-## Licença
-
-Direitos autorais (c) Glu Tech Organization. Todos os direitos reservados.
-
-Licenciado sob a licença do [MIT](https://github.com/glu-tech/DepreNotNow/blob/main/LICENSE).
